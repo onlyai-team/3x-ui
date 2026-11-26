@@ -49,6 +49,7 @@ services:
       # When XUI_PORT is set, publish the same container port (for example "8080:8080").
       - "37029:37029"
       - "2053:2053"
+      - "2096:2096"
     restart: unless-stopped
 
   postgres:
